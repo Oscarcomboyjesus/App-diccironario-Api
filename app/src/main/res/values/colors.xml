@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Paleta estilo iOS - colores suaves y pasteles -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_purple">#AF52DE</color>
+    <color name="ios_pink">#FF2D55</color>
+    <color name="ios_cyan">#5AC8FA</color>
+    <color name="ios_orange">#FF9500</color>
+    
+    <!-- Glassmorphism estilo iOS - más translúcido y brillante -->
+    <color name="glass_white">#40FFFFFF</color>
+    <color name="glass_white_light">#50FFFFFF</color>
+    <color name="glass_white_dark">#30FFFFFF</color>
+    <color name="glass_border">#60FFFFFF</color>
+    <color name="glass_shadow">#20000000</color>
+    
+    <!-- Background gradient estilo iOS - gradiente suave -->
+    <color name="bg_start">#1C1C1E</color>
+    <color name="bg_mid">#2C2C2E</color>
+    <color name="bg_end">#1C1C1E</color>
+    
+    <!-- Text colors estilo iOS - negros para mejor visibilidad -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#1C1C1E</color>
+    <color name="text_hint">#8E8E93</color>
+    <color name="text_tertiary">#636366</color>
+    
+    <!-- Button colors estilo iOS -->
+    <color name="button_primary">#007AFF</color>
+    <color name="button_primary_dark">#0051D5</color>
+    <color name="button_secondary">#FF2D55</color>
+    <color name="button_glass">#30FFFFFF</color>
+    
+    <!-- Shadow colors iOS -->
+    <color name="shadow_dark">#30000000</color>
+    <color name="shadow_light">#10000000</color>
+    <color name="shadow_ios">#40000000</color>
+</resources>
+
+
+

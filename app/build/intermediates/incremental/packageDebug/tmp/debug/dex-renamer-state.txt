@@ -1,0 +1,10 @@
+#Tue Dec 09 13:24:11 CST 2025
+base.0=/home/oscardjc/Escritorio/Practica 2 Parcial 3 app/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/home/oscardjc/Escritorio/Practica 2 Parcial 3 app/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.2=/home/oscardjc/Escritorio/Practica 2 Parcial 3 app/app/build/intermediates/dex/debug/mergeProjectDexDebug/14/classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=14/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex

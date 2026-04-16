@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme estilo iOS -->
+    <style name="Theme.PracticaXML" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary brand color estilo iOS -->
+        <item name="colorPrimary">@color/ios_blue</item>
+        <item name="colorPrimaryVariant">@color/ios_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/ios_pink</item>
+        <item name="colorSecondaryVariant">@color/ios_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color - transparente para glassmorphism estilo iOS -->
+        <item name="android:statusBarColor" tools:targetApi="l">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds" tools:targetApi="l">true</item>
+        <!-- Navigation bar transparente -->
+        <item name="android:navigationBarColor" tools:targetApi="l">@android:color/transparent</item>
+        <!-- Window background -->
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <!-- Full screen para efecto inmersivo -->
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
+
+
+

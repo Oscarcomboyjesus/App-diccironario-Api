@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_button_primary_pressed.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/button_primary_pressed.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_glass_input.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/glass_input.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_bg_gradient.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_glass_input.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/glass_input.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_glass_card.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/glass_card.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_button_secondary.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_button_primary.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_button_primary.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_button_secondary.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_button_primary_pressed.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/button_primary_pressed.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_glass_card.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/glass_card.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-debug-31:/drawable_glass_result.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.5/com.ejemplo.practicaxml.app-main-33:/drawable/glass_result.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_bg_gradient.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.ejemplo.practicaxml.app-debug-31:/drawable_glass_result.xml.flat",
+        "source": "com.ejemplo.practicaxml.app-main-33:/drawable/glass_result.xml"
+    }
+]

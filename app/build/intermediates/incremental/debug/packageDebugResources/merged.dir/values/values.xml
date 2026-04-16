@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="bg_end">#1C1C1E</color>
+    <color name="bg_mid">#2C2C2E</color>
+    <color name="bg_start">#1C1C1E</color>
+    <color name="black">#FF000000</color>
+    <color name="button_glass">#30FFFFFF</color>
+    <color name="button_primary">#007AFF</color>
+    <color name="button_primary_dark">#0051D5</color>
+    <color name="button_secondary">#FF2D55</color>
+    <color name="glass_border">#60FFFFFF</color>
+    <color name="glass_shadow">#20000000</color>
+    <color name="glass_white">#40FFFFFF</color>
+    <color name="glass_white_dark">#30FFFFFF</color>
+    <color name="glass_white_light">#50FFFFFF</color>
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_cyan">#5AC8FA</color>
+    <color name="ios_orange">#FF9500</color>
+    <color name="ios_pink">#FF2D55</color>
+    <color name="ios_purple">#AF52DE</color>
+    <color name="shadow_dark">#30000000</color>
+    <color name="shadow_ios">#40000000</color>
+    <color name="shadow_light">#10000000</color>
+    <color name="text_hint">#8E8E93</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#1C1C1E</color>
+    <color name="text_tertiary">#636366</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">PracticaXML</string>
+    <style name="Theme.PracticaXML" parent="Theme.AppCompat.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/ios_blue</item>
+        <item name="colorPrimaryVariant">@color/ios_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/ios_pink</item>
+        <item name="colorSecondaryVariant">@color/ios_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds" ns1:targetApi="l">true</item>
+        
+        <item name="android:navigationBarColor" ns1:targetApi="l">@android:color/transparent</item>
+        
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        
+    </style>
+</resources>
